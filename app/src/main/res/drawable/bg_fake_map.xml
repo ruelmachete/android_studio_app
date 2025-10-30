@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="150dp"
+    android:viewportWidth="300"
+    android:viewportHeight="150">
+    <!-- Light gray background -->
+    <path
+        android:fillColor="#F0F0F0"
+        android:pathData="M0,0h300v150h-300z"/>
+
+    <!-- Darker gray roads -->
+    <path
+        android:strokeColor="#D0D0D0"
+        android:strokeWidth="10"
+        android:pathData="M0,50 L100,50 L100,120 L180,120 L180,20 L300,20"/>
+    <path
+        android:strokeColor="#D0D0D0"
+        android:strokeWidth="8"
+        android:pathData="M40,0 L40,100 L250,100 L250,150"/>
+    <path
+        android:strokeColor="#D0D0D0"
+        android:strokeWidth="12"
+        android:pathData="M150,0 L150,75 L220,75 L220,150"/>
+    <path
+        android:strokeColor="#D0D0D0"
+        android:strokeWidth="7"
+        android:pathData="M0,130 L300,130"/>
+
+    <!-- Green-ish blocks for parks/buildings -->
+    <path
+        android:fillColor="#E0EAE0"
+        android:pathData="M10,10 H30 V40 H10z"/>
+    <path
+        android:fillColor="#E0EAE0"
+        android:pathData="M190,30 H240 V65 H190z"/>
+    <path
+        android:fillColor="#E0EAE0"
+        android:pathData="M50,110 H90 V140 H50z"/>
+</vector>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary app colors for RED THEME -->
+    <color name="colorPrimary">#C80815</color>
+    <color name="colorPrimaryDark">#A30611</color>
+    <color name="colorAccent">#E53935</color>
+
+    <!-- Bottom navigation selector colors -->
+    <color name="nav_item_color_checked">#C80815</color>
+    <color name="nav_item_color_unchecked">#757575</color>
+
+    <!-- Default Theme Colors -->
+    <color name="purple_500">#C80815</color> <!-- Replaced -->
+    <color name="purple_700">#A30611</color> <!-- Replaced -->
+    <color name="teal_200">#E53935</color> <!-- Replaced -->
+    <color name="teal_700">#C80815</color> <!-- Replaced -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
